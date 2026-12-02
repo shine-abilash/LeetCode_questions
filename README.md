@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shine-abilash/LeetCode_questions/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/shine-abilash/LeetCode_questions/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/shine-abilash/LeetCode_questions/tree/main/0046-permutations/) | Medium |
 | [0055-jump-game](https://github.com/shine-abilash/LeetCode_questions/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/shine-abilash/LeetCode_questions/tree/main/0056-merge-intervals/) | Medium |
 | [0079-word-search](https://github.com/shine-abilash/LeetCode_questions/tree/main/0079-word-search/) | Medium |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/shine-abilash/LeetCode_questions/tree/main/0022-generate-parentheses/) | Medium |
+| [0046-permutations](https://github.com/shine-abilash/LeetCode_questions/tree/main/0046-permutations/) | Medium |
 | [0052-n-queens-ii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0052-n-queens-ii/) | Hard |
 | [0079-word-search](https://github.com/shine-abilash/LeetCode_questions/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/shine-abilash/LeetCode_questions/tree/main/0093-restore-ip-addresses/) | Medium |
