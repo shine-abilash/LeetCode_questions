@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shine-abilash/LeetCode_questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/shine-abilash/LeetCode_questions/tree/main/0130-surrounded-regions/) | Medium |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0169-majority-element](https://github.com/shine-abilash/LeetCode_questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/shine-abilash/LeetCode_questions/tree/main/0198-house-robber/) | Medium |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/shine-abilash/LeetCode_questions/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/shine-abilash/LeetCode_questions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shine-abilash/LeetCode_questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/shine-abilash/LeetCode_questions/tree/main/0198-house-robber/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/shine-abilash/LeetCode_questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Stack
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/shine-abilash/LeetCode_questions/tree/main/0058-length-of-last-word/) | Easy |
 | [0079-word-search](https://github.com/shine-abilash/LeetCode_questions/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/shine-abilash/LeetCode_questions/tree/main/0093-restore-ip-addresses/) | Medium |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0242-valid-anagram](https://github.com/shine-abilash/LeetCode_questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shine-abilash/LeetCode_questions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/shine-abilash/LeetCode_questions/tree/master/0389-find-the-difference) |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/shine-abilash/LeetCode_questions/tree/master/0001-two-sum) |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/shine-abilash/LeetCode_questions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/shine-abilash/LeetCode_questions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/shine-abilash/LeetCode_questions/tree/master/0169-majority-element) |
@@ -239,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/shine-abilash/LeetCode_questions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/shine-abilash/LeetCode_questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -400,4 +405,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/shine-abilash/LeetCode_questions/tree/main/0169-majority-element/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
