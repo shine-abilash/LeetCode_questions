@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0821-shortest-distance-to-a-character](https://github.com/shine-abilash/LeetCode_questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/shine-abilash/LeetCode_questions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0909-snakes-and-ladders](https://github.com/shine-abilash/LeetCode_questions/tree/main/0909-snakes-and-ladders/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/shine-abilash/LeetCode_questions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0934-shortest-bridge](https://github.com/shine-abilash/LeetCode_questions/tree/main/0934-shortest-bridge/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [0980-unique-paths-iii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0980-unique-paths-iii/) | Hard |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shine-abilash/LeetCode_questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/shine-abilash/LeetCode_questions/tree/main/0198-house-robber/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/shine-abilash/LeetCode_questions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/shine-abilash/LeetCode_questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/shine-abilash/LeetCode_questions/tree/main/0733-flood-fill/) | Easy |
 | [0864-shortest-path-to-get-all-keys](https://github.com/shine-abilash/LeetCode_questions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0909-snakes-and-ladders](https://github.com/shine-abilash/LeetCode_questions/tree/main/0909-snakes-and-ladders/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/shine-abilash/LeetCode_questions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0934-shortest-bridge](https://github.com/shine-abilash/LeetCode_questions/tree/main/0934-shortest-bridge/) | Medium |
 | [0980-unique-paths-iii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0994-rotting-oranges](https://github.com/shine-abilash/LeetCode_questions/tree/main/0994-rotting-oranges/) | Medium |
