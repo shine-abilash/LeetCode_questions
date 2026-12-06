@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/shine-abilash/LeetCode_questions/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/shine-abilash/LeetCode_questions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/shine-abilash/LeetCode_questions/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/shine-abilash/LeetCode_questions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shine-abilash/LeetCode_questions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -459,4 +460,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0433-minimum-genetic-mutation](https://github.com/shine-abilash/LeetCode_questions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/shine-abilash/LeetCode_questions/tree/main/0752-open-the-lock/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/shine-abilash/LeetCode_questions/tree/main/0258-add-digits/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/shine-abilash/LeetCode_questions/tree/main/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
