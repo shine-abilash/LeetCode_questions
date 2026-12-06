@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0980-unique-paths-iii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0980-unique-paths-iii/) | Hard |
 | [0994-rotting-oranges](https://github.com/shine-abilash/LeetCode_questions/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/shine-abilash/LeetCode_questions/tree/master/1004-max-consecutive-ones-iii) |
+| [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shine-abilash/LeetCode_questions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1219-path-with-maximum-gold](https://github.com/shine-abilash/LeetCode_questions/tree/main/1219-path-with-maximum-gold/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/shine-abilash/LeetCode_questions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0433-minimum-genetic-mutation](https://github.com/shine-abilash/LeetCode_questions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/shine-abilash/LeetCode_questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0752-open-the-lock](https://github.com/shine-abilash/LeetCode_questions/tree/main/0752-open-the-lock/) | Medium |
+| [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shine-abilash/LeetCode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shine-abilash/LeetCode_questions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Divide and Conquer
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/shine-abilash/LeetCode_questions/tree/main/0743-network-delay-time/) | Medium |
 | [0841-keys-and-rooms](https://github.com/shine-abilash/LeetCode_questions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0934-shortest-bridge](https://github.com/shine-abilash/LeetCode_questions/tree/main/0934-shortest-bridge/) | Medium |
+| [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shine-abilash/LeetCode_questions/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/shine-abilash/LeetCode_questions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0909-snakes-and-ladders](https://github.com/shine-abilash/LeetCode_questions/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0934-shortest-bridge](https://github.com/shine-abilash/LeetCode_questions/tree/main/0934-shortest-bridge/) | Medium |
 | [0994-rotting-oranges](https://github.com/shine-abilash/LeetCode_questions/tree/main/0994-rotting-oranges/) | Medium |
+| [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shine-abilash/LeetCode_questions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/shine-abilash/LeetCode_questions/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/shine-abilash/LeetCode_questions/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
@@ -460,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0433-minimum-genetic-mutation](https://github.com/shine-abilash/LeetCode_questions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/shine-abilash/LeetCode_questions/tree/main/0752-open-the-lock/) | Medium |
+| [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
