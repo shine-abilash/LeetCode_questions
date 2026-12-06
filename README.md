@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shine-abilash/LeetCode_questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/shine-abilash/LeetCode_questions/tree/main/0198-house-robber/) | Medium |
+| [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/shine-abilash/LeetCode_questions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/shine-abilash/LeetCode_questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Stack
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/shine-abilash/LeetCode_questions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shine-abilash/LeetCode_questions/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shine-abilash/LeetCode_questions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/shine-abilash/LeetCode_questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shine-abilash/LeetCode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/shine-abilash/LeetCode_questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0210-course-schedule-ii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0210-course-schedule-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/shine-abilash/LeetCode_questions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0547-number-of-provinces](https://github.com/shine-abilash/LeetCode_questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/shine-abilash/LeetCode_questions/tree/main/0684-redundant-connection/) | Medium |
@@ -428,4 +431,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
