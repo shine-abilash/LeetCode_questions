@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/shine-abilash/LeetCode_questions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shine-abilash/LeetCode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/shine-abilash/LeetCode_questions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shine-abilash/LeetCode_questions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shine-abilash/LeetCode_questions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shine-abilash/LeetCode_questions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/shine-abilash/LeetCode_questions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shine-abilash/LeetCode_questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/shine-abilash/LeetCode_questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0752-open-the-lock](https://github.com/shine-abilash/LeetCode_questions/tree/main/0752-open-the-lock/) | Medium |
 | [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shine-abilash/LeetCode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shine-abilash/LeetCode_questions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Divide and Conquer
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shine-abilash/LeetCode_questions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
