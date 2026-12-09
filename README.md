@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/shine-abilash/LeetCode_questions/tree/main/0058-length-of-last-word/) | Easy |
 | [0079-word-search](https://github.com/shine-abilash/LeetCode_questions/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/shine-abilash/LeetCode_questions/tree/main/0093-restore-ip-addresses/) | Medium |
+| [0127-word-ladder](https://github.com/shine-abilash/LeetCode_questions/tree/main/0127-word-ladder/) | Hard |
 | [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0242-valid-anagram](https://github.com/shine-abilash/LeetCode_questions/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/shine-abilash/LeetCode_questions/tree/main/0290-word-pattern/) | Easy |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/shine-abilash/LeetCode_questions/tree/master/0001-two-sum) |
+| [0127-word-ladder](https://github.com/shine-abilash/LeetCode_questions/tree/main/0127-word-ladder/) | Hard |
 | [0139-word-break](https://github.com/shine-abilash/LeetCode_questions/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/shine-abilash/LeetCode_questions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/shine-abilash/LeetCode_questions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/shine-abilash/LeetCode_questions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0127-word-ladder](https://github.com/shine-abilash/LeetCode_questions/tree/main/0127-word-ladder/) | Hard |
 | [0130-surrounded-regions](https://github.com/shine-abilash/LeetCode_questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0210-course-schedule-ii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/shine-abilash/LeetCode_questions/tree/main/0279-perfect-squares/) | Medium |
@@ -477,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0127-word-ladder](https://github.com/shine-abilash/LeetCode_questions/tree/main/0127-word-ladder/) | Hard |
 | [0433-minimum-genetic-mutation](https://github.com/shine-abilash/LeetCode_questions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/shine-abilash/LeetCode_questions/tree/main/0752-open-the-lock/) | Medium |
 | [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
