@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/shine-abilash/LeetCode_questions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/shine-abilash/LeetCode_questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shine-abilash/LeetCode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/shine-abilash/LeetCode_questions/tree/master/1672-richest-customer-wealth) |
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shine-abilash/LeetCode_questions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shine-abilash/LeetCode_questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shine-abilash/LeetCode_questions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -417,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/shine-abilash/LeetCode_questions/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shine-abilash/LeetCode_questions/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shine-abilash/LeetCode_questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -436,12 +440,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/shine-abilash/LeetCode_questions/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/shine-abilash/LeetCode_questions/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/shine-abilash/LeetCode_questions/tree/main/0743-network-delay-time/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/shine-abilash/LeetCode_questions/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/shine-abilash/LeetCode_questions/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -449,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/shine-abilash/LeetCode_questions/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/shine-abilash/LeetCode_questions/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -506,4 +513,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/shine-abilash/LeetCode_questions/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 <!---LeetCode Topics End-->
