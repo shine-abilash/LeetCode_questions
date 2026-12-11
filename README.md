@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shine-abilash/LeetCode_questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/shine-abilash/LeetCode_questions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shine-abilash/LeetCode_questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
