@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0052-n-queens-ii/) | Hard |
 | [0079-word-search](https://github.com/shine-abilash/LeetCode_questions/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/shine-abilash/LeetCode_questions/tree/main/0093-restore-ip-addresses/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/shine-abilash/LeetCode_questions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0980-unique-paths-iii](https://github.com/shine-abilash/LeetCode_questions/tree/main/0980-unique-paths-iii/) | Hard |
 | [1219-path-with-maximum-gold](https://github.com/shine-abilash/LeetCode_questions/tree/main/1219-path-with-maximum-gold/) | Medium |
 ## Depth-First Search
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/shine-abilash/LeetCode_questions/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/shine-abilash/LeetCode_questions/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/shine-abilash/LeetCode_questions/tree/main/0743-network-delay-time/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/shine-abilash/LeetCode_questions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0841-keys-and-rooms](https://github.com/shine-abilash/LeetCode_questions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0934-shortest-bridge](https://github.com/shine-abilash/LeetCode_questions/tree/main/0934-shortest-bridge/) | Medium |
 | [1036-escape-a-large-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1036-escape-a-large-maze/) | Hard |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/shine-abilash/LeetCode_questions/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/shine-abilash/LeetCode_questions/tree/main/0743-network-delay-time/) | Medium |
 | [0752-open-the-lock](https://github.com/shine-abilash/LeetCode_questions/tree/main/0752-open-the-lock/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/shine-abilash/LeetCode_questions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0841-keys-and-rooms](https://github.com/shine-abilash/LeetCode_questions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0864-shortest-path-to-get-all-keys](https://github.com/shine-abilash/LeetCode_questions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0909-snakes-and-ladders](https://github.com/shine-abilash/LeetCode_questions/tree/main/0909-snakes-and-ladders/) | Medium |
@@ -421,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/shine-abilash/LeetCode_questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/shine-abilash/LeetCode_questions/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/shine-abilash/LeetCode_questions/tree/main/0743-network-delay-time/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/shine-abilash/LeetCode_questions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0841-keys-and-rooms](https://github.com/shine-abilash/LeetCode_questions/tree/main/0841-keys-and-rooms/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/shine-abilash/LeetCode_questions/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/shine-abilash/LeetCode_questions/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
@@ -478,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/shine-abilash/LeetCode_questions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shine-abilash/LeetCode_questions/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Database
 | Problem Name | Difficulty |
