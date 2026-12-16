@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/shine-abilash/LeetCode_questions/tree/master/1672-richest-customer-wealth) |
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/shine-abilash/LeetCode_questions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/shine-abilash/LeetCode_questions/tree/master/1672-richest-customer-wealth) |
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shine-abilash/LeetCode_questions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Prefix Sum
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1559-detect-cycles-in-2d-grid](https://github.com/shine-abilash/LeetCode_questions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/shine-abilash/LeetCode_questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1905-count-sub-islands](https://github.com/shine-abilash/LeetCode_questions/tree/main/1905-count-sub-islands/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/shine-abilash/LeetCode_questions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/shine-abilash/LeetCode_questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/shine-abilash/LeetCode_questions/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shine-abilash/LeetCode_questions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
