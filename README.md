@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/shine-abilash/LeetCode_questions/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shine-abilash/LeetCode_questions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/shine-abilash/LeetCode_questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shine-abilash/LeetCode_questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shine-abilash/LeetCode_questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2301-match-substring-after-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/shine-abilash/LeetCode_questions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shine-abilash/LeetCode_questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/shine-abilash/LeetCode_questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/shine-abilash/LeetCode_questions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
@@ -545,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0258-add-digits](https://github.com/shine-abilash/LeetCode_questions/tree/main/0258-add-digits/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/shine-abilash/LeetCode_questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shine-abilash/LeetCode_questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
